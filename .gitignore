@@ -1,0 +1,28 @@
+# DOS and assembler output
+/build/
+*.exe
+*.exe_
+*.exe_.*
+*.com
+*.obj
+*.o
+*.map
+*.lst
+*.err
+*.bak
+
+# Python test environment
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+
+# Local settings and packaging
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.zip

@@ -1,0 +1,4 @@
+* text=auto
+*.asm text eol=crlf linguist-language=Assembly
+*.py text eol=lf
+*.png binary
